@@ -1,11 +1,12 @@
 ### E aí, eu sou o [Nuno](https://github.com/nuno1227) 👋
 
-Desenvolvo automações, bots de Discord e aplicações web, sempre testando ideias novas e procurando ampliar meu conhecimento.
+Desenvolvo automações, bots de Discord e aplicações web, cheats pra jogos, e sempre testando ideias novas e procurando ampliar meu conhecimento.
 
 **O que eu curto construir e explorar:**
 
 - 🤖 Automações e bots para Discord
 - 🌐 Interfaces e aplicações web
+- 🔥 Cheats para jogos
 - ✨ Inteligências Artificais
 - 🎨 UI Design e prototipação
 
