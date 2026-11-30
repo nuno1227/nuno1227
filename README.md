@@ -1,33 +1,20 @@
-<div align="center">
-  <img width="680" src="https://media.tenor.com/qJ5evVs-_uUAAAAC/anime.gif" alt="Anime vibes" />
+<img align="right" width="300" src="https://media.tenor.com/qJ5evVs-_uUAAAAC/anime.gif" alt="anime" />
 
-  <h3>Nuno · Brasil</h3>
+### nuno
 
-  <p>
-    Faço automações, bots de Discord e coisas pra web.<br />
-    Curto UI design, café e testar ideias aleatórias no código.
-  </p>
+Faço bots de Discord, automações e interfaces pra web.<br />
+Curto UI limpa, café e inventar projeto do nada.
 
-  <p>
-    <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=a855f7" alt="Node.js" />
-    <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=a855f7" alt="React" />
-    <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=a855f7" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=a855f7" alt="Python" />
-  </p>
+<img src="https://skillicons.dev/icons?i=nodejs,react,js,py,git&theme=dark" height="32" alt="tech stack" />
 
-  <p>
-    <a href="https://instagram.com/nunebas_">Instagram (@nunebas_)</a>
-  </p>
-</div>
+[ig · @nunebas_](https://instagram.com/nunebas_)
 
-<br />
+<br clear="both" />
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/nuno1227/nuno1227/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
-
-<br />
+---
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/nuno1227/nuno1227/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
+  <br />
   <sub><i>“O amor é uma ótima razão pra que tudo dê errado.”</i></sub>
 </p>
